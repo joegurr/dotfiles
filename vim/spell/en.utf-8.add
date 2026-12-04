@@ -51,6 +51,7 @@ AuthenticationResult
 Autoencoders
 B12
 BESS
+BMAC
 BNN
 BNNs
 Baba
@@ -58,9 +59,11 @@ Backprop
 BadGateway
 Bajaj
 Barangaroo
+Barunga
 BatchCheckLayerAvailability
 BatchGetImage
 BatchResources
+Batemans
 BatteryMaker
 BatteryMakerStack
 BatteryMakerSubmission
@@ -69,7 +72,9 @@ Beej's
 Bendigo
 Bernardine
 Berowra
+Bhakti
 Bhattacharya
+Blackheath
 Blochaus
 Blockchain
 Blowering
@@ -117,6 +122,7 @@ CloudFront
 CloudTrail
 CloudWatch
 Cloudwatch
+Coffs
 Cognito
 Colours
 Columbo
@@ -271,6 +277,7 @@ Hesse
 Heyworth
 HiGHS
 Hickel
+Hing
 Hiraide
 Honneybee
 Hspec
@@ -301,6 +308,7 @@ Isuru's
 Jabez
 Jamis
 Janek
+Jatbula
 Jennette
 Jeykll
 Jin
@@ -316,6 +324,7 @@ Kang
 Karan
 Kathryn
 Katta's
+Kayaking
 Kazuo
 Kazzi
 Kepert
@@ -329,6 +338,7 @@ Kosciuszko
 Krantz
 Kubernetes
 Kundera
+LANTITE
 LGAS
 LICENSEID
 LLM
@@ -425,6 +435,7 @@ NPKET
 NSW
 NSW1
 NUM
+Nadg
 Nadg's
 Nagel
 Narada
@@ -461,6 +472,7 @@ OutputContract
 OutputFlag
 P's
 PARAMS
+PDHPE
 PEAKER
 PHEV
 PII
@@ -539,6 +551,7 @@ RDMS
 RDSBackup
 REPLENISHABLE
 REZ
+RPL
 RRN
 RRP
 RUGBYR
@@ -567,6 +580,8 @@ Roxy
 Roxy's
 Rubiks
 Runoff
+S1
+S2
 S4
 SA1
 SASS
@@ -633,10 +648,13 @@ SwitchDin
 Symfony
 SystemType
 T00
+T1
 T2
+T4
 TAS
 TAS1
 TBC
+TBD
 TIMESTAMP
 TISM
 TODO
@@ -654,6 +672,7 @@ Telehealth
 TerminateSession
 Tgtk
 Thinkpad
+Tighes
 Tika's
 TimeLimit
 Timequake
@@ -1623,6 +1642,7 @@ whitegrid
 whitespace
 winget
 with
+wk
 wl
 writelp
 ws
@@ -1657,6 +1677,7 @@ z5375985
 zathura
 zathurarc
 zcat
+zg
 zipfile
 zlabel
 zod

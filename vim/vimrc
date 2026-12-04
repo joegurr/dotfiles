@@ -196,14 +196,20 @@ endif
 
 augroup NoSpellExtras
   autocmd!
-  " URLs: scheme://anything-up-to-whitespace
-  autocmd Syntax * syntax match NoSpellUrl  /\v<\a[a-zA-Z0-9+.-]*:\/\/\S+/ contains=@NoSpell containedin=ALL
-  " Git hashes: 7–40 hex chars that include at least one digit
+  " URLs: scheme://... up to whitespace, a quote or a bracket
+  " Two matches each: top-level (plain), and inside other groups (transparent,
+  " keeps string/comment colour). transparent alone breaks @NoSpell at top level.
+  autocmd Syntax * syntax match NoSpellUrl   /\v<\a[a-zA-Z0-9+.-]*:\/\/[^[:space:]"'`<>(){}]+/ contains=@NoSpell
+  autocmd Syntax * syntax match NoSpellUrlIn /\v<\a[a-zA-Z0-9+.-]*:\/\/[^[:space:]"'`<>(){}]+/ contains=@NoSpell contained containedin=ALL transparent
+  " Code identifiers: snake_case, camelCase, PascalCase
+  autocmd Syntax * syntax match NoSpellIdent   /\v<\w*(_|\l\u)\w*>/ contains=@NoSpell
+  autocmd Syntax * syntax match NoSpellIdentIn /\v<\w*(_|\l\u)\w*>/ contains=@NoSpell contained containedin=ALL transparent
+  " Git hashes: 7-40 hex chars that include at least one digit
   autocmd Syntax * syntax match NoSpellHash /\v<(\x{7,40}>)@=\x*\d\x*>/ contains=@NoSpell containedin=ALL
-  " Code identifiers: snake_case, camelCase, PascalCase with humps
-  autocmd Syntax * syntax match NoSpellIdent /\v<\w*(_|\l\u)\w*>/ contains=@NoSpell containedin=ALL
+  " Uni course codes (EDUC6785) and TAFE NSW codes (SIS30619)
+  autocmd Syntax * syntax match NoSpellCourse /\v<\a{4}\d{4}>/ contains=@NoSpell containedin=ALL
+  autocmd Syntax * syntax match NoSpellCourse /\v<\a{3}\d{5}>/ contains=@NoSpell containedin=ALL
+  " :colorscheme runs :hi clear, which wipes links
+  autocmd ColorScheme * highlight link NoSpellHash Constant
 augroup END
-
-" Optional: give them a look so they don't lose highlighting inside comments etc.
-highlight link NoSpellUrl Underlined
 highlight link NoSpellHash Constant

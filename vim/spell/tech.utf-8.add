@@ -4,6 +4,7 @@ AWS
 AWSSRP
 AZs
 Ansible
+Bitwarden
 Brewfile
 CDK
 CLIENTENV
@@ -134,6 +135,7 @@ augroup
 auth
 autocmd
 autojump
+autoload
 autoscaling
 autosquash
 autostash
@@ -148,6 +150,7 @@ bargap
 barh
 barmode
 base64
+basename
 baseurl
 bashrc
 basico
@@ -180,6 +183,7 @@ chrismanbrown
 ci
 cifjyj
 ckt
+clangd
 claude
 cli
 cloudfront
@@ -211,6 +215,7 @@ containedin
 contrib
 coolwarm
 cp
+cppcheck
 cpython
 crossref
 csv
@@ -249,6 +254,7 @@ didt
 diff3
 digit
 direnv
+dirs
 diskutil
 dispatchmodel
 distr
@@ -307,7 +313,9 @@ environmentsecrets
 envrc
 eprint
 errorfactory
+esc
 eslint
+eventstart
 excludesfile
 exercism
 exitcodes
@@ -344,6 +352,7 @@ gammastep
 getattr
 getenv
 gf
+gi
 gitattributes
 gitconfig
 githooks
@@ -353,6 +362,8 @@ gitignore
 gitlab
 glpk
 godaddy
+golang
+gopls
 gp3
 gpg
 gpgsign
@@ -367,7 +378,9 @@ gridspec
 gunicorn
 gurobi
 gurobipy
+gy
 hardcoded
+hardtime
 hasattr
 hashpw
 hdid
@@ -402,6 +415,7 @@ infeas
 infty
 ini
 init
+inoremap
 inplace
 int
 int32
@@ -422,9 +436,11 @@ isouter
 isready
 iterrows
 java
+javascript
 jinja
 jinja2
 jj
+jk
 joegit
 jsii
 json
@@ -472,6 +488,7 @@ lightgray
 lightv
 linalg
 linecolor
+lineno
 linestyle
 linewidth
 linter
@@ -484,6 +501,7 @@ lockfile
 loglike
 logsumexp
 lp
+lsp
 mako
 mancer
 manifoldsequel
@@ -532,10 +550,12 @@ mypy
 mysession
 namecheap
 nans
+nargs
 navs
 navset
 nb
 nbconvert
+nbsp
 nbstripout
 ncycles
 ndarray
@@ -544,11 +564,13 @@ netrw
 newaxis
 newsboat
 nixos
+nnoremap
 nobrowse
 nodelay
 nofile
 nomount
 nonstopmode
+nop
 normalv
 notna
 nper
@@ -579,6 +601,7 @@ pandoc
 param
 paramancer
 parameterize
+passthru
 pathspec
 pdflatex
 pdfpagemode
@@ -658,6 +681,8 @@ refs
 refyear
 regex
 relu
+rem2html
+rem2ps2
 renderable
 repn
 repr
@@ -665,9 +690,11 @@ rerere
 resp
 resync
 revokedtoken
+rg
 rhs
 rightarrow
 rm
+rn
 rollbacks
 rsconnect
 rss
@@ -711,6 +738,7 @@ skyblue
 soc
 soln
 spacelab
+spl
 splitlines
 sqlalchemy
 sqlite
@@ -720,6 +748,7 @@ ssh
 ssm
 sso
 stackoverflow
+startup
 statsig
 stderr
 stdin
@@ -735,6 +764,7 @@ submodule's
 subpackage
 subpatterns
 subseteq
+sudo
 suptitle
 svc
 swayconfig
@@ -775,6 +805,7 @@ toml
 tqdm
 tr
 trigdate
+tsserver
 ttyper
 tummychow
 twinx
@@ -783,6 +814,7 @@ typeguard
 typer
 uat
 udemy
+undodir
 unescaped
 unescapes
 unflatten
@@ -805,6 +837,7 @@ v1's
 v2
 v3
 v4
+v5
 vapor
 var
 varepsilon
@@ -813,6 +846,7 @@ venv
 vgit
 vhost
 vimrc
+vimscript
 viridis
 virtualenv
 virtualenvs

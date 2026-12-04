@@ -17,3 +17,4 @@ export GPG_TTY=$(tty)
 export PASSWORD_STORE_DIR=/home/joe/.journal/journal
 export PASSWORD_STORE_GPG_OPTS="--armor"
 export JOURNAL_DEVICE=noether
+export REMIND_DIR=/home/joe/.reminders
