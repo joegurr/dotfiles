@@ -12,9 +12,14 @@ CONFIG_FILEPATH = BASEDIR / "dotfiles.conf"
 class Platform(Enum):
     LINUX = "linux"
     DARWIN = "darwin"
+    ANDROID = "android"
 
 
-def parse_config_file(filepath: Path) -> list[tuple[Path, Path, Platform | None]]:
+# None means the dotfile is linked on every platform
+Platforms = frozenset[Platform] | None
+
+
+def parse_config_file(filepath: Path) -> list[tuple[Path, Path, Platforms]]:
     dotfiles = []
     with open(filepath) as f:
         for l in f:
@@ -23,17 +28,21 @@ def parse_config_file(filepath: Path) -> list[tuple[Path, Path, Platform | None]
             parts = [w.strip() for w in l.split("|")]
             if len(parts) != 3:
                 sys.exit("Malformed dotfiles.conf")
-            dst, src, platform = parts
-            platform = Platform(platform) if platform else None
-            dotfiles.append((Path(dst), Path(src), platform))
+            dst, src, platforms = parts
+            platforms = (
+                frozenset(Platform(p.strip()) for p in platforms.split(","))
+                if platforms
+                else None
+            )
+            dotfiles.append((Path(dst), Path(src), platforms))
     return dotfiles
 
 
 def link(
-    dotfile: tuple[Path, Path, Platform | None], dry_run: bool, platform: Platform
+    dotfile: tuple[Path, Path, Platforms], dry_run: bool, platform: Platform
 ) -> bool:
-    dst, src, dotfile_platform = dotfile
-    if dotfile_platform is not None and dotfile_platform != platform:
+    dst, src, dotfile_platforms = dotfile
+    if dotfile_platforms is not None and platform not in dotfile_platforms:
         return True
     dst = dst.expanduser()
     src = (BASEDIR / src).resolve()
