@@ -1,9 +1,14 @@
 #!/bin/sh
-# Pick a Bitwarden entry with wofi and copy its password, skipping cliphist
+# Pick a Bitwarden entry with fzf and copy its password
 
-export PATH="$HOME/.cargo/bin:$PATH"
-name=$(rbw list | wofi --dmenu -p password) || exit
-touch "$XDG_RUNTIME_DIR/cliphist-pause"
-rbw get "$name" | wl-copy -n
-sleep 1; rm -f "$XDG_RUNTIME_DIR/cliphist-pause"
-(sleep 30; wl-copy --clear) &
+rbw unlock || exit
+name=$(rbw list | fzf) || exit
+
+if [ -n "$TERMUX_VERSION" ]; then
+    rbw get "$name" | termux-clipboard-set
+else
+    # cliphist skips copies while this file exists (see swayconfig)
+    touch "$XDG_RUNTIME_DIR/cliphist-pause"
+    rbw get "$name" | wl-copy -n
+    sleep 1; rm "$XDG_RUNTIME_DIR/cliphist-pause"
+fi

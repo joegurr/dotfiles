@@ -1,5 +1,5 @@
 # dircolors sets LS_COLORS, which both ls and eza read
-if test -x /usr/bin/dircolors; then
+if command -v dircolors > /dev/null 2>&1; then
     test -r ~/.dircolors && eval "$(dircolors -b ~/.dircolors)" || eval "$(dircolors -b)"
 fi
 
@@ -10,7 +10,7 @@ alias fgrep='grep -F --color=auto'
 
 if command -v eza > /dev/null 2>&1; then
     alias ls='eza'
-elif test -x /usr/bin/dircolors; then
+elif command -v dircolors > /dev/null 2>&1; then
     alias ls='ls --color=auto'
 fi
 

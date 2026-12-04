@@ -16,7 +16,6 @@ floating_modifier $mod normal
 bindsym $mod+Return exec alacritty
 bindsym $mod+d exec wofi --show drun
 bindsym $mod+c exec cliphist list | wofi --dmenu | cliphist decode | wl-copy
-bindsym $mod+p exec '$HOME/.local/bin/,rbw'
 bindsym $mod+Shift+q kill
 bindsym $mod+Escape exec swaylock -f
 
