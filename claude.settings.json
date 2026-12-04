@@ -1,4 +1,8 @@
 {
+  "env": {
+    "BASH_DEFAULT_TIMEOUT_MS": "1800000",
+    "BASH_MAX_TIMEOUT_MS": "7200000"
+  },
   "attribution": {
     "commit": "",
     "pr": ""
@@ -32,7 +36,7 @@
     ],
     "defaultMode": "default"
   },
-  "model": "opus",
+  "model": "opus[1m]",
   "hooks": {
     "Notification": [
       {
@@ -75,20 +79,16 @@
     "enabled": false,
     "allowUnsandboxedCommands": false
   },
+  "tui": "fullscreen",
   "skipWorkflowUsageWarning": true,
   "theme": "light",
   "preferredNotifChannel": "auto",
   "switchModelsOnFlag": false,
+  "fileCheckpointingEnabled": true,
   "autoMode": {
     "allow": [
       "$defaults",
       "Bash(op read:*)"
     ]
-  },
-  "tui": "fullscreen",
-  "env": {
-    "BASH_DEFAULT_TIMEOUT_MS": "1800000",
-    "BASH_MAX_TIMEOUT_MS": "7200000"
-  },
-  "fileCheckpointingEnabled": true
+  }
 }

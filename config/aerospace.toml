@@ -13,7 +13,13 @@
 
 config-version = 2
 
-after-startup-command = []
+# Outlook and Teams are macOS Login Items already, so only launch the rest here
+# (listing them in both places would start them twice).
+after-startup-command = [
+    'exec-and-forget open -a Alacritty',
+    'exec-and-forget open -a Firefox',
+    'exec-and-forget open -a Notes',
+]
 start-at-login = true
 enable-normalization-flatten-containers = true
 enable-normalization-opposite-orientation-for-nested-containers = true
@@ -41,6 +47,30 @@ gaps.outer.right = 4
 # Floating Finder hides that but gives up tiling, so the rule of thumb is to
 # avoid Finder tabs here: open a window per folder and let them tile honestly,
 # then ctrl-alt-w to stack them if you want tab-like behaviour.
+
+# Startup layout. Alacritty is startup-only so that ctrl-alt-enter still opens a
+# terminal on whichever workspace you're on; the rest always go home.
+[[on-window-detected]]
+    if.app-id = 'org.alacritty'
+    if.during-aerospace-startup = true
+    run = 'move-node-to-workspace 1'
+
+[[on-window-detected]]
+    if.app-id = 'org.mozilla.firefox'
+    run = 'move-node-to-workspace 2'
+
+[[on-window-detected]]
+    if.app-id = 'com.microsoft.Outlook'
+    run = 'move-node-to-workspace 3'
+
+[[on-window-detected]]
+    if.app-id = 'com.microsoft.teams2'
+    run = 'move-node-to-workspace 4'
+
+[[on-window-detected]]
+    if.app-id = 'com.apple.Notes'
+    run = 'move-node-to-workspace 5'
+
 [mode.main.binding]
     # Applications
     ctrl-alt-enter = 'exec-and-forget open -na Alacritty'
