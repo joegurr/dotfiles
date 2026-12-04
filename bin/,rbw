@@ -1,0 +1,9 @@
+#!/bin/sh
+# Pick a Bitwarden entry with wofi and copy its password, skipping cliphist
+
+export PATH="$HOME/.cargo/bin:$PATH"
+name=$(rbw list | wofi --dmenu -p password) || exit
+touch "$XDG_RUNTIME_DIR/cliphist-pause"
+rbw get "$name" | wl-copy -n
+sleep 1; rm -f "$XDG_RUNTIME_DIR/cliphist-pause"
+(sleep 30; wl-copy --clear) &
