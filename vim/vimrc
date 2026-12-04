@@ -28,6 +28,7 @@ endif
 if g:env_var_gruvbox_background == "light"
   let g:gruvbox_contrast_light = 'hard'
 endif
+let g:gruvbox_improved_warnings = 1
 
 " hardtime
 let g:hardtime_default_on = 1
@@ -86,6 +87,12 @@ set spelllang=en_gb
 set spell
 " zg/1zg adds to the prose list (synced with Thunderbird by ,s), 2zg to the code list
 set spellfile=~/.vim/spell/en.utf-8.add,~/.vim/spell/tech.utf-8.add
+
+" No 'capitalise start of sentence' check in code/config files
+augroup NoSpellCap
+  autocmd!
+  autocmd FileType gitignore,conf,python,sh,yaml,toml setlocal spellcapcheck=
+augroup END
 
 " Turn on syntax highlighting.
 syntax on
