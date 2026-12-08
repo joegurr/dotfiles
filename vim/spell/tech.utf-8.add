@@ -399,6 +399,7 @@ github
 githubusercontent
 gitignore
 gitlab
+globstar
 glpk
 godaddy
 golang
@@ -790,6 +791,7 @@ shellcheck
 shinyapps
 shinyswatch
 shinywidgets
+shopt
 showgrid
 showlegend
 signingkey
@@ -848,6 +850,7 @@ tanstack
 tarsnap
 telnet
 termcolor
+termux
 test1
 test4
 test6
