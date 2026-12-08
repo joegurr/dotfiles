@@ -1020,6 +1020,7 @@ figsize
 figtext
 filepath
 filesystem
+filetype
 fillna
 filt
 filter
@@ -1131,6 +1132,8 @@ intens
 intepretation
 intepreted
 intercon
+interconnector
+interconnectors
 intercons
 invertibility
 io
@@ -1236,6 +1239,7 @@ matricesManifest
 max
 maxItems
 maxLength
+maxavail
 maxs
 maxv
 mcfly

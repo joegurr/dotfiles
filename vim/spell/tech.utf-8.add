@@ -28,6 +28,7 @@ EC2
 ECR
 ELBSubnets
 EXPR
+Ecma
 Exercism
 FCASDEV
 Float32Block
@@ -35,6 +36,8 @@ Frontend
 GITHASH
 Gurobi
 HHMMSS
+HISTFILESIZE
+HISTSIZE
 Hadoop
 Hspec
 Http3
@@ -43,8 +46,13 @@ Kubernetes
 LICENSEID
 LTS
 Laravel
+MLFs
 MLPRegressor
 Mod4
+NEM's
+NEMDE
+NEMWEB
+NERDTree
 NUM
 Numpy
 OAuth
@@ -54,6 +62,7 @@ ONEHUNDREDEIGHTY
 ONEHUNDREDTWENTY
 OSX
 PARAMS
+PS1
 Pandera
 Paramancer
 Popen
@@ -85,8 +94,10 @@ Symfony
 T00
 TIMESTAMP
 TORUSDEV
+TOTALDEMAND
 TWOHUNDREDFORTY
 Timestamp
+UIGF
 UUID
 UUIDs
 VCPU
@@ -157,6 +168,7 @@ awslogs
 axisbelow
 azim
 backend
+bandavail
 bargap
 barh
 barmode
@@ -165,6 +177,7 @@ basename
 baseurl
 bashrc
 basico
+batcat
 batterymip
 behavior
 bfill
@@ -179,6 +192,7 @@ brotlicffi
 bruno
 buftype
 bwd
+bwipeout
 cartesian
 cartesianapidb
 cattrs
@@ -193,6 +207,7 @@ cext
 chdir
 choicelist
 chrismanbrown
+chroot
 ci
 cifjyj
 ckt
@@ -252,6 +267,7 @@ db
 dbus
 dc
 dd
+debian
 debuggable
 dedt
 defaultdict
@@ -272,6 +288,7 @@ direnv
 dirs
 diskutil
 dispatchmodel
+dist
 distr
 div
 django
@@ -307,6 +324,7 @@ e4
 e9
 eDP
 eb
+ebcli
 ec2
 ecr
 ecs
@@ -354,6 +372,7 @@ filesystem
 fillna
 filt
 fipy
+fixedload
 fixup
 flake8
 flaskparser
@@ -395,6 +414,7 @@ grep
 gridcolor
 gridscout
 gridspec
+gsub
 gunicorn
 gurobi
 gurobipy
@@ -442,6 +462,7 @@ int32
 inten
 intens
 intercon
+interconnector's
 intercons
 io
 ipykernel
@@ -515,6 +536,7 @@ linter
 linux
 listdir
 litera
+lman
 loadbalancer
 lobste
 lockfile
@@ -553,6 +575,7 @@ metadatas
 metolius
 millis
 mingen
+minimumload
 minmax
 mkdir
 mkspell
@@ -645,6 +668,8 @@ plotdata
 plotly
 plugin
 png
+popup
+popups
 porkbun
 pos
 positionals
@@ -659,6 +684,7 @@ prefetch
 prerun
 presign
 presigned
+priceband
 prob
 probplot
 processinputs
@@ -672,6 +698,7 @@ px
 py
 py's
 pyarrow
+pyc
 pycache
 pycodestyle
 pycognito
@@ -726,6 +753,8 @@ rhs
 rightarrow
 rm
 rn
+rocdown
+rocup
 rofi
 rollbacks
 rsconnect
@@ -749,6 +778,8 @@ serverless
 ses
 sessionmaker
 set
+setaf
+setf
 setlocal
 setuptools
 sg
@@ -763,6 +794,7 @@ showgrid
 showlegend
 signingkey
 silu
+sim
 sk
 skipna
 skiprows
@@ -853,6 +885,7 @@ typeguard
 typer
 uat
 udemy
+uigf
 undodir
 unescaped
 unescapes
