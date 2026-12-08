@@ -30,6 +30,9 @@ if [ -n "$TERMUX_VERSION" ]; then
     export PASSWORD_STORE_DIR=/data/data/com.termux/files/home/storage/shared/journal
 
     alias cal='make --no-print-directory -C /storage/emulated/0/reminders open'
+    if [ -d "$HOME/.cargo/bin" ]; then
+        PATH="$HOME/.cargo/bin:$PATH"
+    fi
 fi
 
 # don't put duplicate lines or lines starting with space in the history.
