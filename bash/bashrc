@@ -114,8 +114,20 @@ fi
 
 if test -r "/opt/homebrew/etc/profile.d/bash_completion.sh"; then
     source "/opt/homebrew/etc/profile.d/bash_completion.sh"
-elif test -r "/etc/bash_completion.d/git-prompt"; then
-    source "/etc/bash_completion.d/git-prompt"
+fi
+
+# debian: /etc/.../git-prompt; termux: $PREFIX/etc/.../git-prompt.sh
+if ! declare -F __git_ps1 > /dev/null; then
+    for _gp in /etc/bash_completion.d/git-prompt \
+               "${PREFIX:-/usr}/etc/bash_completion.d/git-prompt.sh" \
+               "$_sys/share/git/contrib/completion/git-prompt.sh" \
+               "$_sys/share/git-core/contrib/completion/git-prompt.sh"; do
+        if test -r "$_gp"; then
+            source "$_gp"
+            break
+        fi
+    done
+    unset _gp
 fi
 
 # no git-prompt on this box; keep PS1 renderable
