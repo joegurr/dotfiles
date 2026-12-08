@@ -220,3 +220,10 @@ augroup NoSpellExtras
   autocmd ColorScheme * highlight link NoSpellHash Constant
 augroup END
 highlight link NoSpellHash Constant
+
+augroup pass_noleak
+	autocmd!
+	autocmd BufNewFile,BufReadPre */pass.*/*.txt
+		\ set local noswapfile noundofile nobackup nowritebackup |
+		\ set viminfo= clipboard=
+augroup END

@@ -91,7 +91,7 @@
 	review = "!f() { git diff --no-prefix \"$@\" | vim -c 'setlocal ft=diff buftype=nofile' -; }; f"
 
 [include]
-	path = /home/joe/.gitconfig.local
+	path = ~/.gitconfig.local
 
 [gcrypt]
 	gpg-args = --quiet --logger-file /dev/null

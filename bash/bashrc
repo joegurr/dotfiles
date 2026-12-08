@@ -20,6 +20,16 @@ esac
 _sys=/usr
 if [ -n "$TERMUX_VERSION" ]; then
     _sys=$PREFIX
+    export GPG_TTY=$(tty)
+    export EDITOR=vim
+
+    if test -z "$SSH_AUTH_SOCK"; then
+        eval "$(ssh-agent -s)" >/dev/null
+    fi
+
+    export PASSWORD_STORE_DIR=/data/data/com.termux/files/home/storage/shared/journal
+
+    alias cal='make --no-print-directory -C /storage/emulated/0/reminders open'
 fi
 
 # don't put duplicate lines or lines starting with space in the history.
